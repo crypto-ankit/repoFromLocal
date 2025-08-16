@@ -1,0 +1,2 @@
+Hi There! Creating repo from local and then pushing to already created remote repo. That mean syncing remote repo and local repo
+
